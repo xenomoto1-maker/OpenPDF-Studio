@@ -36,4 +36,6 @@ private:
     QSaveFile             *m_file  { nullptr };
     QCryptographicHash     m_hash  { QCryptographicHash::Sha256 };
     QByteArray             m_expected;
+    qint64                 m_received { 0 };
+    QString                m_error;
 };
